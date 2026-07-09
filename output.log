@@ -1,0 +1,225 @@
+INFO:root:Kết nối database thành công
+ERROR:root:Menu item đã tồn tại
+ERROR:root:Menu item đã tồn tại
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\main.py", line 63, in create_menu_item
+    new_menu_item = menu_item_service.create_menu_item_service(db, request_body.model_dump())
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 9, in create_menu_item_service
+    raise DataExist("Menu item đã tồn tại")
+exception.DataExist: Menu item đã tồn tại
+ERROR:root:Menu item đã tồn tại
+ERROR:root:Menu item đã tồn tại
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\main.py", line 63, in create_menu_item
+    new_menu_item = menu_item_service.create_menu_item_service(db, request_body.model_dump())
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 9, in create_menu_item_service
+    raise DataExist("Menu item đã tồn tại")
+exception.DataExist: Menu item đã tồn tại
+ERROR:root:Menu item đã tồn tại
+ERROR:root:Menu item đã tồn tại
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\main.py", line 63, in create_menu_item
+    new_menu_item = menu_item_service.create_menu_item_service(db, request_body.model_dump())
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 9, in create_menu_item_service
+    raise DataExist("Menu item đã tồn tại")
+exception.DataExist: Menu item đã tồn tại
+ERROR:root:Lỗi tạo dữ liệu
+ERROR:root:'MenuItem' object is not iterable
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 15, in create_menu_item_service
+    db.flush(new_menu_item)
+    ~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4395, in _flush
+    for o in objects:
+             ^^^^^^^
+TypeError: 'MenuItem' object is not iterable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\main.py", line 63, in create_menu_item
+    new_menu_item = menu_item_service.create_menu_item_service(db, request_body.model_dump())
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 19, in create_menu_item_service
+    raise DatabaseError(e)
+exception.DatabaseError: 'MenuItem' object is not iterable
+ERROR:root:Menu item đã tồn tại
+ERROR:root:Menu item đã tồn tại
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\main.py", line 78, in create_menu_item
+    new_menu_item = menu_item_service.create_menu_item_service(db, request_body.model_dump())
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 9, in create_menu_item_service
+    raise DataExist("Menu item đã tồn tại")
+exception.DataExist: Menu item đã tồn tại
+ERROR:root:Lỗi cập nhật dữ liệu
+ERROR:root:Lỗi cập nhật dữ liệu
+ERROR:root:Lỗi cập nhật dữ liệu
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\cursors.py", line 159, in execute
+    result = self._query(query)
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\cursors.py", line 330, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\connections.py", line 582, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\connections.py", line 847, in _read_query_result
+    result.read()
+    ~~~~~~~~~~~^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\connections.py", line 1245, in read
+    first_packet = self.connection._read_packet()
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+pymysql.err.IntegrityError: (1048, "Column 'dish_code' cannot be null")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 37, in update_menu_item_service
+    db.flush()
+    ~~~~~~~~^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4353, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4488, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 122, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4449, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 465, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 641, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 86, in save_obj
+    _emit_update_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        update,
+        ^^^^^^^
+    )
+    ^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 913, in _emit_update_statements
+    c = connection.execute(
+        statement, multiparams, execution_options=execution_options
+    )
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1421, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\cursors.py", line 159, in execute
+    result = self._query(query)
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\cursors.py", line 330, in _query
+    conn.query(q)
+    ~~~~~~~~~~^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\connections.py", line 582, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\connections.py", line 847, in _read_query_result
+    result.read()
+    ~~~~~~~~~~~^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\connections.py", line 1245, in read
+    first_packet = self.connection._read_packet()
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\connections.py", line 803, in _read_packet
+    packet.raise_for_error()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\protocol.py", line 219, in raise_for_error
+    err.raise_mysql_exception(self._data)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\session13_venv\Lib\site-packages\pymysql\err.py", line 154, in raise_mysql_exception
+    raise errorclass(errno, errval, sqlstate=sqlstate)
+sqlalchemy.exc.IntegrityError: (pymysql.err.IntegrityError) (1048, "Column 'dish_code' cannot be null")
+[SQL: UPDATE menu_items SET dish_code=%(dish_code)s, calorie_count=%(calorie_count)s, status=%(status)s WHERE menu_items.id = %(menu_items_id)s]
+[parameters: {'dish_code': None, 'calorie_count': None, 'status': None, 'menu_items_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\main.py", line 114, in update_menu_item
+    menu_item = menu_item_service.update_menu_item_service(db, menu_item_id, request_body.model_dump())
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 41, in update_menu_item_service
+    raise DatabaseError("Lỗi cập nhật dữ liệu")
+exception.DatabaseError: Lỗi cập nhật dữ liệu
+ERROR:root:Không tìm thấy dữ liệu
+ERROR:root:Không tìm thấy dữ liệu
+Traceback (most recent call last):
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\main.py", line 143, in delete_menu_item_by_id
+    menu_item_service.delete_menu_item_sesrvice(db, menu_item_id)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Sang\PTIT_Document\Python_fastAPI_CNTT5\Session13\menu_item_service.py", line 52, in delete_menu_item_sesrvice
+    raise DataNotFound("Không tìm thấy dữ liệu")
+exception.DataNotFound: Không tìm thấy dữ liệu
